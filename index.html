@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17211f" />
+  <title>Nuestra historia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+  <div class="floating-layer" id="floatingLayer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-heart">♥</span>
+      <span>Nuestra historia</span>
+    </div>
+    <div class="progress-wrap" aria-label="Progreso">
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <span id="progressText">Inicio</span>
+    </div>
+  </header>
+
+  <main class="app">
+    <section class="screen active" id="inicio" data-step="0">
+      <div class="card hero-card">
+        <div class="hero-decoration decoration-left">✦</div>
+        <div class="hero-decoration decoration-right">♥</div>
+
+        <span class="eyebrow">Una pequeña aventura para ti</span>
+        <h1>Nuestra historia comenzó hace poco, pero ya significa muchísimo para mí.</h1>
+        <p class="lead">
+          Preparé este juego para que recuerdes algunos de los momentos más bonitos
+          que hemos vivido juntos. Cada nivel te acercará un poco más al verdadero final.
+        </p>
+
+        <div class="rules-grid">
+          <article class="mini-card">
+            <span>01</span>
+            <strong>Lee cada recuerdo</strong>
+            <p>Cada capítulo guarda una parte de nosotros.</p>
+          </article>
+          <article class="mini-card">
+            <span>02</span>
+            <strong>Avanza por los niveles</strong>
+            <p>No hay respuestas malas, solo recuerdos.</p>
+          </article>
+          <article class="mini-card">
+            <span>03</span>
+            <strong>Desbloquea el final</strong>
+            <p>La última recompensa todavía está oculta.</p>
+          </article>
+        </div>
+
+        <button class="primary-btn next-btn" data-next="mes1" data-achievement="Nivel 1 desbloqueado">
+          Comenzar aventura
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" id="mes1" data-step="1">
+      <div class="card chapter-card">
+        <div class="chapter-number">01</div>
+        <div>
+          <span class="chapter-label">Nivel 1 · El comienzo</span>
+          <h2>Solo había pasado una semana desde que nos conocimos.</h2>
+        </div>
+
+        <div class="memory-layout">
+          <div class="memory-copy">
+            <p>
+              Todavía nos estábamos descubriendo, pero ese día ya me di cuenta
+              de lo bien que lo pasaba contigo.
+            </p>
+            <p>
+              Fuimos a comer a <strong>Carl's Jr.</strong>, jugamos
+              <strong>bingo</strong> y terminamos en <strong>Chuck E. Cheese</strong>,
+              riéndonos y jugando como niños.
+            </p>
+            <p>
+              Antes de despedirnos, te dejé en la guantera una
+              <strong>Red Bull de açaí</strong> y tus
+              <strong>gomitas Eucalyptus</strong> favoritas.
+            </p>
+          </div>
+
+          <div class="memory-board">
+            <div class="memory-chip peach">🍔 Carl's Jr.</div>
+            <div class="memory-chip lavender">🎟️ Bingo</div>
+            <div class="memory-chip mint">🎮 Chuck E. Cheese</div>
+            <div class="memory-chip gold">🥤 Sorpresa en la guantera</div>
+          </div>
+        </div>
+
+        <div class="level-footer">
+          <div class="unlocked">
+            <span>✓</span>
+            Primer recuerdo completado
+          </div>
+          <button class="primary-btn next-btn" data-next="mes2" data-achievement="Nivel 2 desbloqueado">
+            Siguiente nivel <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="mes2" data-step="2">
+      <div class="card chapter-card">
+        <div class="chapter-number">02</div>
+        <div>
+          <span class="chapter-label">Nivel 2 · Un día importante</span>
+          <h2>Entre cosas frikis y un momento que significó mucho para ti.</h2>
+        </div>
+
+        <div class="memory-layout reverse">
+          <div class="memory-board">
+            <div class="memory-chip lavender">✨ Feria friki</div>
+            <div class="memory-chip gold">📅 19 de mayo</div>
+            <div class="memory-chip peach">🎓 Tu investidura</div>
+            <div class="memory-chip mint">💬 Conversar con tu mamá</div>
+          </div>
+
+          <div class="memory-copy">
+            <p>
+              Fuimos juntos a una <strong>feria friki</strong>, recorrimos puestos,
+              vimos cosas que nos gustan y seguimos sumando recuerdos.
+            </p>
+            <p>
+              Pero también estuvo el <strong>19 de mayo</strong>, cuando pude
+              acompañarte en tu <strong>investidura</strong>.
+            </p>
+            <p>
+              Ese día conversé muchísimo con tu mamá y sentí que, poco a poco,
+              empezaba a conocer una parte mucho más importante de tu mundo.
+            </p>
+          </div>
+        </div>
+
+        <div class="level-footer">
+          <div class="unlocked">
+            <span>✓</span>
+            Segundo recuerdo completado
+          </div>
+          <button class="primary-btn next-btn" data-next="mes3" data-achievement="Nivel 3 desbloqueado">
+            Siguiente nivel <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="mes3" data-step="3">
+      <div class="card chapter-card">
+        <div class="chapter-number">03</div>
+        <div>
+          <span class="chapter-label">Nivel 3 · Lo simple también vale</span>
+          <h2>No siempre se necesita un gran plan para crear un gran recuerdo.</h2>
+        </div>
+
+        <div class="quote-panel">
+          <span class="quote-mark">“</span>
+          <p>
+            Ir a comer, conversar y pasar tiempo contigo hizo que las salidas más
+            simples terminaran convirtiéndose en recuerdos que todavía guardo con cariño.
+          </p>
+        </div>
+
+        <div class="stat-row">
+          <div>
+            <span>100%</span>
+            <small>Conversaciones</small>
+          </div>
+          <div>
+            <span>100%</span>
+            <small>Risas</small>
+          </div>
+          <div>
+            <span>∞</span>
+            <small>Ganas de repetirlo</small>
+          </div>
+        </div>
+
+        <div class="level-footer">
+          <div class="unlocked">
+            <span>✓</span>
+            Tercer recuerdo completado
+          </div>
+          <button class="primary-btn next-btn" data-next="mes4" data-achievement="Nivel 4 desbloqueado">
+            Siguiente nivel <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="mes4" data-step="4">
+      <div class="card chapter-card">
+        <div class="chapter-number">04</div>
+        <div>
+          <span class="chapter-label">Nivel 4 · Un mix de todo</span>
+          <h2>Películas, fútbol, la casita y muchos momentos contigo.</h2>
+        </div>
+
+        <div class="timeline">
+          <article>
+            <span class="timeline-dot peach"></span>
+            <div>
+              <strong>Toy Story</strong>
+              <p>Una película y otra excusa bonita para compartir juntos.</p>
+            </div>
+          </article>
+          <article>
+            <span class="timeline-dot gold"></span>
+            <div>
+              <strong>El Mundial</strong>
+              <p>La emoción de los partidos también terminó siendo parte de nosotros.</p>
+            </div>
+          </article>
+          <article>
+            <span class="timeline-dot mint"></span>
+            <div>
+              <strong>La casita</strong>
+              <p>Momentos tranquilos que terminaron sintiéndose como un lugar propio.</p>
+            </div>
+          </article>
+          <article>
+            <span class="timeline-dot lavender"></span>
+            <div>
+              <strong>El vaso de Lamine Yamal</strong>
+              <p>Un detalle que me demostró cuánto te fijas en las cosas que me gustan.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="level-footer">
+          <div class="unlocked">
+            <span>✓</span>
+            Todos los niveles completados
+          </div>
+          <button class="primary-btn next-btn" data-next="despues" data-achievement="Capítulo secreto desbloqueado">
+            Ver lo que sigue <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="despues" data-step="5">
+      <div class="card after-card">
+        <span class="secret-badge">Capítulo secreto</span>
+        <h2>Bueno… una vez que pasaste todos los niveles, viene lo siguiente.</h2>
+
+        <div class="after-grid">
+          <article class="story-tile beach">
+            <span>🌊</span>
+            <h3>Fuimos a la playa</h3>
+            <p>Lo pasamos bien y pudiste compartir con mi familia.</p>
+          </article>
+
+          <article class="story-tile family">
+            <span>🏡</span>
+            <h3>Conocí mucho más a tu familia</h3>
+            <p>Hasta pude conocer a tu papá y sentirme cada vez más cerca de tu mundo.</p>
+          </article>
+
+          <article class="story-tile rocco">
+            <span>🐾</span>
+            <h3>También apareció el Rocco</h3>
+            <p>Porque incluso esos pequeños integrantes se volvieron parte de nuestra historia.</p>
+          </article>
+
+          <article class="story-tile together">
+            <span>♥</span>
+            <h3>Hemos pasado muchas cosas juntos</h3>
+            <p>Y sin darme cuenta, te convertiste literalmente en una parte de mí.</p>
+          </article>
+        </div>
+
+        <div class="emotional-note">
+          <p>
+            No fue solamente una salida, una película o un regalo. Fueron muchas cosas
+            pequeñas que, juntas, hicieron que empezaras a ocupar un lugar enorme en mi vida.
+          </p>
+        </div>
+
+        <button class="primary-btn next-btn" data-next="carta" data-achievement="Carta final desbloqueada">
+          Abrir la carta final <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" id="carta" data-step="6">
+      <div class="card letter-card">
+        <div class="letter-top">
+          <span class="eyebrow dark">Para ti</span>
+          <span class="seal">♥</span>
+        </div>
+
+        <h2>Estos meses contigo han sido demasiado bonitos.</h2>
+
+        <div class="letter-paper">
+          <p>
+            No soy el mejor haciendo este tipo de cosas y quizás por eso preparé
+            todos estos niveles: porque quería encontrar una manera distinta de
+            mostrarte cuánto significas para mí.
+          </p>
+          <p>
+            Gracias por cada salida, por cada conversación, por dejarme conocer
+            a tu familia, por compartir con la mía, por los momentos en la casita,
+            por la playa, por el Rocco y por cada detalle que terminó formando esta historia.
+          </p>
+          <p>
+            Me encanta conocerte cada día un poco más. Me gusta acompañarte,
+            escucharte, reírme contigo y sentir que hasta el plan más sencillo
+            se vuelve especial cuando estás tú.
+          </p>
+          <p>
+            Si esto fuera Los Sims, nuestra barra de amistad estaría completa
+            y la de romance ya estaría esperando que alguien eligiera la siguiente interacción.
+          </p>
+          <p class="letter-highlight">
+            Yo sí quiero elegirla, porque quiero seguir viviendo momentos contigo
+            y comenzar una nueva etapa a tu lado.
+          </p>
+        </div>
+
+        <button class="primary-btn next-btn" data-next="pregunta">
+          Tengo una pregunta <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" id="pregunta" data-step="7">
+      <div class="card proposal-card">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="big-heart">♥</div>
+        <span class="eyebrow">Nueva misión disponible</span>
+        <h2>¿Quieres ser mi polola?</h2>
+        <p>
+          Quiero que este sea el comienzo oficial de todo lo que todavía nos queda por vivir.
+        </p>
+
+        <div class="answer-buttons">
+          <button class="primary-btn accept-btn" id="siBtn">Sí, quiero ♥</button>
+          <button class="secondary-btn accept-btn" id="obvioBtn">Obviamente sí</button>
+        </div>
+
+        <p class="reward-hint">Hay una recompensa secreta esperando tu respuesta.</p>
+      </div>
+    </section>
+
+
+    <section class="screen" id="teaser" data-step="8">
+      <div class="card teaser-card">
+        <div class="teaser-particles" aria-hidden="true">
+          <span>✦</span>
+          <span>♥</span>
+          <span>◇</span>
+          <span>✦</span>
+          <span>♥</span>
+        </div>
+
+        <span class="eyebrow">Aparición especial</span>
+        <h2>La recompensa final se está preparando...</h2>
+        <p class="teaser-copy">
+          Esto todavía no es la skin. Es solo un pequeño anticipo antes de revelar
+          la verdadera sorpresa.
+        </p>
+
+        <div class="teaser-stage">
+          <div class="teaser-glow"></div>
+          <img
+            src="assets/seraphine-teaser-animado.gif?v=2"
+            alt="Animación de Seraphine antes de revelar la recompensa"
+          />
+          <div class="teaser-scan"></div>
+          <div class="teaser-vignette"></div>
+        </div>
+
+        <div class="loading-panel">
+          <div class="loading-row">
+            <span id="teaserMessage">Sincronizando recuerdos...</span>
+            <strong id="teaserPercent">0%</strong>
+          </div>
+          <div class="loading-track">
+            <div class="loading-fill" id="teaserFill"></div>
+          </div>
+        </div>
+
+        <button class="secondary-btn teaser-skip" id="teaserSkip">
+          Ver recompensa ahora
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" id="recompensa" data-step="9">
+      <div class="card reward-card">
+        <div class="achievement-banner">
+          <span>✦</span>
+          <div>
+            <small>Logro desbloqueado</small>
+            <strong>Ahora somos pololos</strong>
+          </div>
+          <span>✦</span>
+        </div>
+
+        <span class="eyebrow">Recompensa secreta</span>
+        <h2>Seraphine T1 desbloqueada.</h2>
+        <p class="reward-copy">
+          Ahora entiendes por qué esta parte tenía que aparecer solamente después de tu respuesta.
+        </p>
+
+        <div class="reward-frame">
+          <div class="reward-glow"></div>
+          <img src="assets/seraphine-t1.png" alt="Seraphine T1, recompensa desbloqueada" />
+          <span class="unlock-stamp">DESBLOQUEADA</span>
+        </div>
+
+        <div class="final-message">
+          <span>28 de julio</span>
+          <p>Nueva etapa desbloqueada: seguir creando recuerdos juntos. ♥</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status">
+    <span class="toast-icon">✓</span>
+    <div>
+      <small>Progreso guardado</small>
+      <strong id="toastText">Nivel desbloqueado</strong>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
