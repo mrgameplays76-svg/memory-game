@@ -1,26 +1,23 @@
-# Página de petición de pololeo — versión 3 corregida
+# Página de petición de pololeo — versión 4
 
-Se corrigió el GIF de Seraphine.
+## Corrección principal
 
-## Qué ocurrió
+La imagen final de Seraphine T1 ahora está integrada directamente dentro de `index.html`.
 
-El archivo anterior tenía extensión `.gif`, pero internamente era una imagen PNG estática.
-Esta versión utiliza el GIF animado real descargado desde el enlace de Giphy.
+Esto evita el ícono de imagen rota en GitHub Pages, incluso si el archivo externo no se sube correctamente o GitHub no encuentra la ruta.
 
-## Archivo correcto
+## Archivos necesarios
 
-- `assets/seraphine-teaser-animado.gif`
+Sube todos los archivos de esta carpeta al repositorio:
 
-Además, el HTML incluye `?v=2` para evitar que el navegador reutilice la imagen anterior desde la caché.
+- `index.html`
+- `styles.css`
+- `script.js`
+- carpeta `assets` completa
 
-## Cómo probarla
+La carpeta `assets` sigue siendo necesaria para el GIF animado del teaser.
 
-1. Descomprime todo el ZIP.
-2. Abre `index.html`.
-3. Avanza hasta aceptar la petición.
-4. Antes de T1 Seraphine aparecerá el GIF animado.
+## Importante
 
-## GitHub Pages
-
-Reemplaza todos los archivos anteriores del repositorio por los de esta carpeta,
-incluyendo la carpeta completa `assets`.
+Elimina primero los archivos antiguos del repositorio o reemplázalos completamente por esta versión.
+Después espera a que GitHub Pages termine una nueva implementación.
